@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О компании Перспектива ТЦ | Опыт и сертификаты</title>
+    <Description>Узнайте больше о «БезопасностьПро» (Перспектива ТЦ). Работаем с 2000 года, реализовали более 500 проектов для ЖК и бизнес-центров в Москве и Подольске.</Description>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Героическая секция */
+        .about-hero {
+            padding: 8rem 0 4rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><rect width="100" height="100" fill="none"/><circle cx="50" cy="50" r="40" fill="white" opacity="0.05"/></svg>');
+            opacity: 0.3;
+        }
+
+        .about-hero-content {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .about-hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+            color: white;
+        }
+
+        .about-hero-subtitle {
+            font-size: 1.3rem;
+            opacity: 0.95;
+            line-height: 1.6;
+        }
+
+        /* Статистика */
+        .about-stats {
+            padding: 4rem 0;
+            background: white;
+        }
+
+        .about-stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .about-stat-card {
+            text-align: center;
+            padding: 2rem 1.5rem;
+            background: #f9fafb;
+            border-radius: 1rem;
+            transition: all 0.3s;
+            border: 2px solid transparent;
+        }
+
+        .about-stat-card:hover {
+            transform: translateY(-5px);
+            border-color: #2563eb;
+            box-shadow: 0 10px 25px rgba(37, 99, 235, 0.1);
+        }
+
+        .about-stat-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            color: white;
+            font-size: 1.5rem;
+        }
+
+        .about-stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #1f2937;
+            margin-bottom: 0.5rem;
+        }
+
+        .about-stat-label {
+            color: #6b7280;
+            font-size: 0.95rem;
+        }
+
+        /* История компании */
+        .about-timeline {
+            padding: 4rem 0;
+            background: #f9fafb;
+        }
+
+        .timeline-container {
+            max-width: 900px;
+            margin: 3rem auto 0;
+            position: relative;
+        }
+
+        .timeline-container::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: linear-gradient(to bottom, #667eea, #764ba2);
+            transform: translateX(-50%);
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 4rem;
+        }
+
+        .timeline-item:nth-child(odd) .timeline-content {
+            margin-left: 0;
+            margin-right: calc(50% + 40px);
+            text-align: right;
+        }
+
+        .timeline-item:nth-child(even) .timeline-content {
+            margin-left: calc(50% + 40px);
+            margin-right: 0;
+        }
+
+        .timeline-dot {
+            position: absolute;
+            left: 50%;
+            top: 0;
+            width: 20px;
+            height: 20px;
+            background: white;
+            border: 4px solid #2563eb;
+            border-radius: 50%;
+            transform: translateX(-50%);
+            z-index: 2;
+        }
+
+        .timeline-content {
+            background: white;
+            padding: 2rem;
+            border-radius: 1rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s;
+        }
+
+        .timeline-content:hover {
+            transform: scale(1.02);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .timeline-year {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #2563eb;
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: #1f2937;
+            margin-bottom: 0.75rem;
+        }
+
+        .timeline-text {
+            color: #6b7280;
+            line-height: 1.6;
+        }
+
+        /* Оборудование */
+        .about-equipment {
+            padding: 4rem 0;
+            background: white;
+        }
+
+        .equipment-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .equipment-card {
+            background: #f9fafb;
+            padding: 2rem;
+            border-radius: 1rem;
+            transition: all 0.3s;
+            border: 2px solid transparent;
+        }
+
+        .equipment-card:hover {
+            border-color: #2563eb;
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(37, 99, 235, 0.1);
+        }
+
+        .equipment-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 0.75rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .equipment-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+            color: #1f2937;
+        }
+
+        .equipment-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .equipment-list li {
+            padding: 0.5rem 0;
+            color: #6b7280;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .equipment-list li::before {
+            content: "✓";
+            color: #10b981;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        /* Команда */
+        .about-team {
+            padding: 4rem 0;
+            background: #f9fafb;
+        }
+
+        .team-features {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .team-feature {
+            background: white;
+            padding: 2rem;
+            border-radius: 1rem;
+            display: flex;
+            gap: 1.5rem;
+            transition: all 0.3s;
+        }
+
+        .team-feature:hover {
+            transform: translateX(5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .team-feature-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+
+        .team-feature-content h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            color: #1f2937;
+        }
+
+        .team-feature-content p {
+            color: #6b7280;
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+
+        /* CTA секция */
+        .about-cta {
+            padding: 4rem 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+        }
+
+        .about-cta h2 {
+            color: white;
+            margin-bottom: 1rem;
+        }
+
+        .about-cta p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-white {
+            background: white;
+            color: #667eea;
+        }
+
+        .btn-white:hover {
+            background: #f3f4f6;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn-outline:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        /* Адаптивность */
+        @media (max-width: 968px) {
+            .about-stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .equipment-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .team-features {
+                grid-template-columns: 1fr;
+            }
+
+            .timeline-container::before {
+                left: 20px;
+            }
+
+            .timeline-item:nth-child(odd) .timeline-content,
+            .timeline-item:nth-child(even) .timeline-content {
+                margin-left: 60px;
+                margin-right: 0;
+                text-align: left;
+            }
+
+            .timeline-dot {
+                left: 20px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .about-hero h1 {
+                font-size: 2rem;
+            }
+
+            .about-hero-subtitle {
+                font-size: 1.1rem;
+            }
+
+            .about-stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .equipment-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .btn {
+                width: 100%;
+                max-width: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Навигация -->
+    <nav>
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <img src="https://s3.iimg.su/s/15/gRZ1lXvxjJyrHM1sMkBHT07rm02Vcv417udc9Ur8.png" width="50" height="50"></a>
+                    <span>Перспектива ТЦ</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="../../Downloads/Telegram%20Desktop/index.html">Главная</a></li>
+                    <li><a href="../../Downloads/Telegram%20Desktop/index.html#services">Услуги</a></li>
+                    <li><a href="../../Downloads/Telegram%20Desktop/index.html#portfolio">Портфолио</a></li>
+                    <li><a href="../../Downloads/Telegram%20Desktop/index.html#contacts">Контакты</a></li>
+                </ul>
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Героическая секция -->
+    <section class="about-hero">
+        <div class="container">
+            <div class="about-hero-content">
+                <h1>О компании Перспектива ТЦ</h1>
+                <p class="about-hero-subtitle">
+                    Ваш надежный партнер в области безопасности с 2000 года.
+                    Более 500 успешных проектов, тысячи довольных клиентов и 25 лет опыта
+                    в индустрии систем безопасности.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Статистика -->
+    <section class="about-stats">
+        <div class="container">
+            <h2>Наши достижения</h2>
+            <div class="about-stats-grid">
+                <div class="about-stat-card">
+                    <div class="about-stat-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <div class="about-stat-number">500+</div>
+                    <div class="about-stat-label">Обслуженных объектов</div>
+                </div>
+
+                <div class="about-stat-card">
+                    <div class="about-stat-icon">
+                        <i class="fas fa-calendar"></i>
+                    </div>
+                    <div class="about-stat-number">25</div>
+                    <div class="about-stat-label">Лет на рынке</div>
+                </div>
+
+                <div class="about-stat-card">
+                    <div class="about-stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="about-stat-number">15+</div>
+                    <div class="about-stat-label">Специалистов в команде</div>
+                </div>
+
+                <div class="about-stat-card">
+                    <div class="about-stat-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <div class="about-stat-number">24/7</div>
+                    <div class="about-stat-label">Поддержка клиентов</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- История компании -->
+    <section class="about-timeline">
+        <div class="container">
+            <h2>История компании</h2>
+            <div class="timeline-container">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2000</div>
+                        <h3 class="timeline-title">Основание компании</h3>
+                        <p class="timeline-text">
+                            Начало работы в сфере установки домофонных систем для жилых комплексов Москвы.
+                            Первые 10 объектов и команда из 3 специалистов.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2005</div>
+                        <h3 class="timeline-title">Расширение услуг</h3>
+                        <p class="timeline-text">
+                            Добавление видеонаблюдения и СКУД в список услуг. Получение сертификатов от
+                            Hikvision и Dahua. Команда выросла до 8 человек.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2010</div>
+                        <h3 class="timeline-title">Первые крупные проекты</h3>
+                        <p class="timeline-text">
+                            Установка комплексной системы безопасности в торговом центре "Галерея".
+                            Обслуживание более 100 объектов. Партнерство с застройщиками.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2015</div>
+                        <h3 class="timeline-title">Сертификация и признание</h3>
+                        <p class="timeline-text">
+                            Получение статуса официального партнера Axis Communications. Внедрение облачных
+                            решений для видеонаблюдения. Команда из 15+ специалистов.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2020</div>
+                        <h3 class="timeline-title">Цифровая трансформация</h3>
+                        <p class="timeline-text">
+                            Запуск собственной CRM-системы. Внедрение IP-домофонов с мобильными приложениями.
+                            Интеграция систем с умным домом.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2025</div>
+                        <h3 class="timeline-title">Лидер рынка</h3>
+                        <p class="timeline-text">
+                            Более 500 обслуживаемых объектов. Круглосуточная техподдержка.
+                            Собственный учебный центр для сотрудников. AI-системы распознавания лиц.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Оборудование -->
+    <section class="about-equipment">
+        <div class="container">
+            <h2>Используемое оборудование</h2>
+            <div class="equipment-grid">
+                <div class="equipment-card">
+                    <div class="equipment-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Видеонаблюдение</h3>
+                    <ul class="equipment-list">
+                        <li>Камеры Hikvision</li>
+                        <li>IP-камеры Dahua</li>
+                        <li>PTZ-камеры Axis</li>
+                        <li>Видеорегистраторы Beward</li>
+                    </ul>
+                </div>
+
+                <div class="equipment-card">
+                    <div class="equipment-icon">
+                        <i class="fas fa-door-open"></i>
+                    </div>
+                    <h3>Домофоны и СКУД</h3>
+                    <ul class="equipment-list">
+                        <li>IP-домофоны BAS-IP</li>
+                        <li>Считыватели «Parsec»</li>
+                        <li>Замки Assa Abloy</li>
+                        <li>Контроллеры «Болид»</li>
+                    </ul>
+                </div>
+
+                <div class="equipment-card">
+                    <div class="equipment-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Охранные системы</h3>
+                    <ul class="equipment-list">
+                        <li>Датчики Paradox</li>
+                        <li>Извещатели «Рубеж»</li>
+                        <li>Панели DSC</li>
+                        <li>GSM-модули</li>
+                    </ul>
+                </div>
+
+                <div class="equipment-card">
+                    <div class="equipment-icon">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h3>Сетевое оборудование</h3>
+                    <ul class="equipment-list">
+                        <li>Коммутаторы PoE</li>
+                        <li>Серверы Supermicro</li>
+                        <li>ИБП APC</li>
+                        <li>Кабель Cat 6/6A</li>
+                    </ul>
+                </div>
+
+                <div class="equipment-card">
+                    <div class="equipment-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3>Шлагбаумы и ворота</h3>
+                    <ul class="equipment-list">
+                        <li>Шлагбаумы FAAC</li>
+                        <li>Ворота DoorHan</li>
+                        <li>Распознавание номеров</li>
+                        <li>Турникеты PERCo</li>
+                    </ul>
+                </div>
+
+                <div class="equipment-card">
+                    <div class="equipment-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Программное обеспечение</h3>
+                    <ul class="equipment-list">
+                        <li>Мобильные приложения</li>
+                        <li>CMS для управления</li>
+                        <li>AI-аналитика видео</li>
+                        <li>Облачное хранение</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+   <section class="about-equipment">
+        <div class="container">
+            <h2 style="margin-bottom: 2rem;">Документация и сертификаты</h2>
+
+            <div class="equipment-grid">
+                <div class="equipment-card doc-card">
+                    <div class="equipment-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Образование</h3>
+                    <div class="doc-image-container">
+                        <a href="https://iimg.su/i/0Z611Z" target="_blank">
+                            <img src="https://s5.iimage.su/s/23/g0Z611ZxcgeKq0PDiBkt58G9qCwZ3FAtBFnivnTL.png" alt="Диплом">
+                        </a>
+                    </div>
+                    <p class="doc-label">Диплом о высшем образовании</p>
+                </div>
+
+                <div class="equipment-card doc-card">
+                    <div class="equipment-icon">
+                        <i class="fas fa-fire-extinguisher"></i>
+                    </div>
+                    <h3>Лицензия МЧС</h3>
+                    <div class="doc-image-container">
+                        <a href="https://iimg.su/i/Z3PplV" target="_blank">
+                            <img src="https://s5.iimage.su/s/23/gZ3PplVxiiR2qqlKrcnkybZtto58acuYIwJzBrKA.png" alt="Лицензия">
+                        </a>
+                    </div>
+                    <p class="doc-label">Лицензия на монтаж и ремонт средств пожарной безопасности</p>
+                </div>
+
+                <div class="equipment-card doc-card">
+                    <div class="equipment-icon">
+                        <i class="fas fa-file-contract"></i>
+                    </div>
+                    <h3>Регистрация ЮЛ</h3>
+                    <div class="doc-image-container">
+                        <a href="https://iimg.su/i/WVqJt7" target="_blank">
+                            <img src="https://s5.iimage.su/s/23/gWVqJt7xqu92t7q1vyEYkIOdF0RJLskV0CSWqk1y.png" alt="Свидетельство">
+                        </a>
+                    </div>
+                    <ul class="equipment-list doc-details">
+                        <li><strong>ОГРН:</strong> 1142225008276</li>
+                        <li><strong>ИНН:</strong> 2221212938</li>
+                        <li><strong>Серия/№:</strong> 78/006810918</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <style>
+        .doc-card {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+        .doc-image-container {
+            width: 100%;
+            height: 350px; /* Фиксированная высота для всех сканов */
+            background: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            overflow: hidden;
+            border-radius: 0.5rem;
+            border: 1px solid #e5e7eb;
+        }
+        .doc-image-container img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain; /* Картинка вписывается полностью без обрезки */
+            transition: transform 0.3s ease;
+        }
+        .doc-image-container:hover img {
+            transform: scale(1.05);
+        }
+        .doc-label {
+            font-size: 0.9rem;
+            color: #6b7280;
+            margin-top: auto; /* Прижимает текст к низу */
+            line-height: 1.4;
+        }
+        .doc-details {
+            font-size: 0.85rem;
+            margin-top: auto;
+        }
+        .doc-details li {
+            padding: 2px 0 !important;
+        }
+        .doc-details li::before {
+            display: none !important; /* Убираем галочки для реквизитов */
+        }
+    </style>
+    <!-- Команда -->
+    <section class="about-team">
+        <div class="container">
+            <h2>Наша команда</h2>
+            <div class="team-features">
+                <div class="team-feature">
+                    <div class="team-feature-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <div class="team-feature-content">
+                        <h3>Сертифицированные специалисты</h3>
+                        <p>Все наши специалисты прошли обучение у производителей оборудования и имеют международные сертификаты</p>
+                    </div>
+                </div>
+
+                <div class="team-feature">
+                    <div class="team-feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="team-feature-content">
+                        <h3>Гарантии качества</h3>
+                        <p>Предоставляем гарантию на оборудование до 5 лет и на монтажные работы до 3 лет</p>
+                    </div>
+                </div>
+
+                <div class="team-feature">
+                    <div class="team-feature-icon">
+                        <i class="fas fa-user-cog"></i>
+                    </div>
+                    <div class="team-feature-content">
+                        <h3>Индивидуальный подход</h3>
+                        <p>Разрабатываем решения под конкретные задачи клиента с учетом бюджета и специфики объекта</p>
+                    </div>
+                </div>
+
+                <div class="team-feature">
+                    <div class="team-feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <div class="team-feature-content">
+                        <h3>Постоянная поддержка</h3>
+                        <p>Круглосуточная техподдержка, регулярное обслуживание и обновление систем</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA секция -->
+    <section class="about-cta">
+        <div class="container">
+            <h2>Готовы начать проект?</h2>
+            <p>Свяжитесь с нами для бесплатной консультации и расчета стоимости</p>
+            <div class="cta-buttons">
+                <a href="../../Downloads/Telegram%20Desktop/index.html#contacts" class="btn btn-white">
+                    <i class="fas fa-envelope"></i>
+                    Оставить заявку
+                </a>
+                <a href="products.html" class="btn btn-outline">
+                    <i class="fas fa-list"></i>
+                    Наши услуги
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="logo">
+                        <a href="https://iimg.su/i/RZ1lXv"><img src="https://s3.iimg.su/s/15/gRZ1lXvxjJyrHM1sMkBHT07rm02Vcv417udc9Ur8.png" width="50" height="50"></a>
+                        <span>Перспектива ТЦ</span>
+                    </div>
+                    <p class="footer-text">Системы безопасности с 2000 года</p>
+                </div>
+                <div>
+                    <h4 class="footer-title">Услуги</h4>
+                    <ul class="footer-links">
+                        <li><a href="../../Downloads/Telegram%20Desktop/index.html#services">Домофоны</a></li>
+                        <li><a href="../../Downloads/Telegram%20Desktop/index.html#services">Видеонаблюдение</a></li>
+                        <li><a href="../../Downloads/Telegram%20Desktop/index.html#services">Шлагбаумы</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Контакты</h4>
+                    <ul class="footer-contacts">
+                        <li><i class="fas fa-phone"></i> 8 (800) 123-45-67</li>
+                        <li><i class="fas fa-envelope"></i> info@perspektiva.ru</li>
+                        <li><i class="fas fa-clock"></i> Пн-Пт: 9:00-18:00</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Перспектива ТЦ. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Мобильное меню
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const navMenu = document.querySelector('.nav-menu');
+
+        if (mobileMenuBtn && navMenu) {
+            mobileMenuBtn.addEventListener('click', function() {
+                navMenu.classList.toggle('active');
+                this.innerHTML = navMenu.classList.contains('active')
+                    ? '<i class="fas fa-times"></i>'
+                    : '<i class="fas fa-bars"></i>';
+            });
+        }
+
+        // Плавная прокрутка навигации
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>

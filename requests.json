@@ -1,0 +1,271 @@
+[
+    {
+        "id": 23,
+        "name": "паоршопар",
+        "phone": "756070 65987",
+        "email": "g@jdvjfdgjfdg",
+        "message": "ввпмавропвшаопошвы",
+        "date": "2025-12-22 16:35:04",
+        "status": "cancelled",
+        "updated_at": "2025-12-24 16:59:34"
+    },
+    {
+        "id": 22,
+        "name": "Иван Ряховский",
+        "phone": "89015953360",
+        "email": "trashikvano@gmail.com",
+        "message": "б",
+        "date": "2025-12-22 08:20:55",
+        "status": "new"
+    },
+    {
+        "id": 21,
+        "name": "Иван Ряховский",
+        "phone": "89015953360",
+        "email": "trashikvano@gmail.com",
+        "message": ",",
+        "date": "2025-12-22 07:28:30",
+        "status": "new"
+    },
+    {
+        "id": 20,
+        "name": "Иван Ряховский",
+        "phone": "89015953360",
+        "email": "trashikvano@gmail.com",
+        "message": "уцацау",
+        "date": "2025-12-21 18:18:11",
+        "status": "new"
+    },
+    {
+        "id": 19,
+        "name": "Иван Ряховский",
+        "phone": "89015953360",
+        "email": "trashikvano@gmail.com",
+        "message": "ьрои",
+        "date": "2025-12-21 18:15:28",
+        "status": "new"
+    },
+    {
+        "id": 18,
+        "name": "Иван Ряховский",
+        "phone": "89015953360",
+        "email": "tra@fdffd",
+        "message": "weffwewef",
+        "date": "2025-12-19 21:35:21",
+        "status": "in_progress",
+        "updated_at": "2025-12-19 21:35:49"
+    },
+    {
+        "id": 17,
+        "name": "Иван Ряховский",
+        "phone": "89015953360",
+        "email": "trashikvano@gmail.com",
+        "message": "Привет",
+        "date": "2025-12-19 12:28:18",
+        "status": "new"
+    },
+    {
+        "id": 16,
+        "name": "Иван Ряховский",
+        "phone": "89015953360",
+        "email": "trashikvano@gmail.com",
+        "message": "effefefeef",
+        "date": "2025-12-19 12:24:56",
+        "status": "new"
+    },
+    {
+        "id": 15,
+        "name": "Иван Ряховский",
+        "phone": "89015953360",
+        "email": "trashikvano@gmail.com",
+        "message": "423243",
+        "date": "2025-12-19 11:17:14",
+        "status": "new"
+    },
+    {
+        "id": 14,
+        "name": "Иван Ряховский",
+        "phone": "89015953360",
+        "email": "trashikvano@gmail.com",
+        "message": "34534435",
+        "date": "2025-12-19 11:16:17",
+        "status": "new",
+        "updated_at": "2025-12-19 11:24:14",
+        "notes": [
+            {
+                "text": "Позвонить ему в 14:00",
+                "date": "2025-12-19 11:24:14"
+            }
+        ]
+    },
+    {
+        "id": 13,
+        "name": "Заявка",
+        "phone": "123456",
+        "email": "bid@mail.com",
+        "message": "Заявка",
+        "date": "2025-12-19 11:04:41",
+        "status": "in_progress",
+        "updated_at": "2025-12-19 11:24:39",
+        "notes": [
+            {
+                "text": "позвоните ему в 14:00",
+                "date": "2025-12-19 11:24:39"
+            }
+        ]
+    },
+    {
+        "id": 12,
+        "name": "Миллионер из Саранска",
+        "phone": "89001234242",
+        "email": "example@gmail.com",
+        "message": "И еще шлагбаум поставьте",
+        "date": "2025-12-19 10:58:51",
+        "status": "in_progress",
+        "updated_at": "2025-12-19 10:59:37"
+    },
+    {
+        "id": 11,
+        "name": "Миллионер из Саранска",
+        "phone": "89001234242",
+        "email": "example@gmail.com",
+        "message": "ау домофон дайте",
+        "date": "2025-12-19 10:57:59",
+        "status": "new"
+    },
+    {
+        "id": 10,
+        "name": "Миллионер из Саранска",
+        "phone": "89001234242",
+        "email": "example@gmail.com",
+        "message": "Дайте домофон пж",
+        "date": "2025-12-19 10:57:17",
+        "status": "cancelled",
+        "updated_at": "2025-12-19 10:58:17"
+    },
+    {
+        "id": 9,
+        "name": "Миллионер из Саранска",
+        "phone": "89001234242",
+        "email": "trashikvano@gmail.com",
+        "message": "Поставьте мне калитку с домофоном",
+        "date": "2025-12-19 10:55:34",
+        "status": "new"
+    },
+    {
+        "id": 8,
+        "name": "Иван Ряховский",
+        "phone": "89015953360",
+        "email": "trashikvano@gmail.com",
+        "message": "аууа",
+        "date": "2025-12-18 22:18:55",
+        "status": "completed",
+        "updated_at": "2025-12-18 22:19:32"
+    },
+    {
+        "id": 7,
+        "name": "Иван Ряховский",
+        "phone": "89015953360",
+        "email": "trashikvano@gmail.com",
+        "message": "а",
+        "date": "2025-12-17 20:27:02",
+        "status": "in_progress",
+        "updated_at": "2025-12-17 20:27:14"
+    },
+    {
+        "id": 6,
+        "name": "Иван Ряховский",
+        "phone": "89015953360",
+        "email": "trashikvano@gmail.com",
+        "message": "тест хуйни",
+        "date": "2025-12-17 09:21:12",
+        "status": "completed",
+        "updated_at": "2025-12-17 09:21:53"
+    },
+    {
+        "id": 5,
+        "name": "Иван Ряховский",
+        "phone": "89015953360",
+        "email": "trashikvano@gmail.com",
+        "message": "fefe",
+        "date": "2025-12-17 09:20:14",
+        "status": "in_progress",
+        "updated_at": "2025-12-17 09:20:44"
+    },
+    {
+        "id": 4,
+        "name": "Иван Ряховский",
+        "phone": "89015953360",
+        "email": "radcliff674067@notlettersmail.com",
+        "message": "аууаау",
+        "date": "2025-12-17 09:15:31",
+        "status": "in",
+        "updated_at": "2025-12-17 09:16:13"
+    },
+    {
+        "id": 3,
+        "name": "Иван Ряховский",
+        "phone": "89015953360",
+        "email": "trashikvano@gmail.com",
+        "message": "аа",
+        "date": "2025-12-17 09:03:35",
+        "status": "cancelled",
+        "updated_at": "2025-12-17 09:03:43"
+    },
+    {
+        "id": 2,
+        "name": "Иван Ряховский",
+        "phone": "89015953360",
+        "email": "trashikvano@gmail.com",
+        "message": "ЧЕКК",
+        "date": "2025-12-17 09:02:53",
+        "status": "in",
+        "updated_at": "2025-12-17 09:03:20"
+    },
+    {
+        "id": 1,
+        "name": "weffe",
+        "phone": "2343",
+        "email": "trashikvano@gmail.comfefe",
+        "message": "effefe",
+        "date": "2025-12-17 08:58:44",
+        "status": "in",
+        "updated_at": "2025-12-17 08:59:33",
+        "notes": [
+            {
+                "text": "Сперма",
+                "date": "2025-12-17 08:59:29"
+            }
+        ]
+    },
+    {
+        "id": 1765902786,
+        "name": "аууа",
+        "phone": "уауа",
+        "email": "trashikvano@gmail.com",
+        "message": "уауаау",
+        "date": "2025-12-16 19:33:06",
+        "status": "in",
+        "updated_at": "2025-12-16 19:33:21"
+    },
+    {
+        "id": 1765876186,
+        "name": "435435",
+        "phone": "345",
+        "email": "botikpopusk567@gmail.com",
+        "message": "пвапва",
+        "date": "2025-12-16 12:09:46",
+        "status": "in",
+        "updated_at": "2025-12-16 12:10:03"
+    },
+    {
+        "id": 1765876069,
+        "name": "3па",
+        "phone": "345",
+        "email": "trashikvano@gmail.com",
+        "message": "пккп",
+        "date": "2025-12-16 12:07:49",
+        "status": "in",
+        "updated_at": "2025-12-16 12:08:18"
+    }
+]

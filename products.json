@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "name": "Пулемет",
+        "description": "стреляет",
+        "price": 42000,
+        "image": "/images/product_1766169279_5957295856.jpg",
+        "date": "2025-12-19 21:34:42"
+    },
+    {
+        "id": 2,
+        "name": "укппку",
+        "description": "кпупку",
+        "price": 234,
+        "image": "/images/product_1766386719_5957295856.jpg",
+        "date": "2025-12-22 09:58:39"
+    },
+    {
+        "id": 3,
+        "name": "аааааа",
+        "description": "аааааа",
+        "price": 20000,
+        "image": "/images/product_1766584109_762265690.jpg",
+        "date": "2025-12-24 16:48:29"
+    }
+]
